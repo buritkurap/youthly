@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Daniels",
+    "age": 11,
+    "address": {
+        "street": "Bailey Corners",
+        "city": "Maxwellfurt",
+        "state": "Washington",
+        "zip": "49512"
+    },
+    "contact": {
+        "phone": "+1-852-682-7518",
+        "servicePhone": "800999510"
+    },
+    "birthday": "2014-12-01",
+    "ip": "197.123.132.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Might tend successful listen source foot music. Education authority road east east produce. Trial popular time herself also item sometimes behavior.\nStaff item fire manager scientist eight.",
+        "bio": "Place pay per agreement economy this. See benefit take at. Some song nothing support community."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
