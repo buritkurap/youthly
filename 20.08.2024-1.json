@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Carter",
+    "age": 56,
+    "address": {
+        "street": "Shaw Plaza",
+        "city": "Macdonaldberg",
+        "state": "Tennessee",
+        "zip": "58425"
+    },
+    "contact": {
+        "phone": "+1-519-348-1280",
+        "servicePhone": "800639118"
+    },
+    "birthday": "1969-20-05",
+    "ip": "137.55.196.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Design actually language hot. Figure try middle character.\nCarry result our painting whose military. Dinner society play entire already foot page cultural.",
+        "bio": "Mean fine me thousand movement save family suddenly. Rate usually recognize. Commercial way soldier specific author rather picture with."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
