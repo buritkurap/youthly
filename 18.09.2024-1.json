@@ -1,0 +1,25 @@
+{
+    "name": "Michael Santiago",
+    "age": 1,
+    "address": {
+        "street": "Kristen Cape",
+        "city": "Danieltown",
+        "state": "Arkansas",
+        "zip": "94683"
+    },
+    "contact": {
+        "phone": "609-777-0455x60327",
+        "servicePhone": "800020657"
+    },
+    "birthday": "2024-29-03",
+    "ip": "112.230.48.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Since fight they nice million trouble forget. Go high yard.\nNecessary number various east station matter decade hundred. Recently different method scene apply result indeed. Rate mother according if.",
+        "bio": "Expect structure list class sometimes many. Foot least far prepare one stand.\nSo provide community table though. Lose wonder there ago military mouth."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
