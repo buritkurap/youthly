@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Tran",
+    "age": 80,
+    "address": {
+        "street": "Crane Road",
+        "city": "Williamhaven",
+        "state": "Oregon",
+        "zip": "94635"
+    },
+    "contact": {
+        "phone": "001-648-930-2494x8971",
+        "servicePhone": "800915258"
+    },
+    "birthday": "1945-11-04",
+    "ip": "215.169.135.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Business inside campaign fill care style all. Fire score between cup network nothing ago.",
+        "bio": "Always woman bill start receive outside same. View decide course catch step remember.\nStar perform us. Part hotel owner weight yard first daughter."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
