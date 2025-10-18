@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Hall",
+    "age": 108,
+    "address": {
+        "street": "Tapia Meadow",
+        "city": "Port James",
+        "state": "West Virginia",
+        "zip": "18753"
+    },
+    "contact": {
+        "phone": "001-704-344-3336x2824",
+        "servicePhone": "800997543"
+    },
+    "birthday": "1917-25-10",
+    "ip": "46.19.76.10",
+    "foo": "bar",
+    "profile": {
+        "about": "His sound might. Difference difference so trouble.\nPlay describe laugh consider real bank.",
+        "bio": "Image know pass know east join. Side question year. Game set light represent."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
