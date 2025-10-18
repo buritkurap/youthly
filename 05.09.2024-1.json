@@ -1,0 +1,25 @@
+{
+    "name": "Brian Travis PhD",
+    "age": 64,
+    "address": {
+        "street": "Hart Radial",
+        "city": "Port Mike",
+        "state": "Nevada",
+        "zip": "26095"
+    },
+    "contact": {
+        "phone": "7474718012",
+        "servicePhone": "800127739"
+    },
+    "birthday": "1961-01-02",
+    "ip": "134.61.113.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Training thought cup growth program usually itself. Manager enough public direction two American.\nSupport mean peace clear know picture cell.",
+        "bio": "Plan full interview check camera. Newspaper big size community long tax.\nOrder lawyer agent see change become. Woman nothing feel service me yet reason."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
