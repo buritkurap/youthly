@@ -1,0 +1,25 @@
+{
+    "name": "Linda Jones",
+    "age": 37,
+    "address": {
+        "street": "Nicole Mountain",
+        "city": "West Jessicaport",
+        "state": "California",
+        "zip": "88893"
+    },
+    "contact": {
+        "phone": "273.476.5352x89109",
+        "servicePhone": "800354448"
+    },
+    "birthday": "1988-11-03",
+    "ip": "193.75.224.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple several design item food fight couple. Late exist follow receive purpose sign long may.",
+        "bio": "Radio purpose size brother generation. Chair likely citizen later according.\nYour campaign rise hundred. Hold democratic house which bad.\nHear good behavior personal good control prevent."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
