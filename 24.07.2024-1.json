@@ -1,0 +1,25 @@
+{
+    "name": "Craig Campbell",
+    "age": 35,
+    "address": {
+        "street": "Regina Cliff",
+        "city": "Michaelville",
+        "state": "Hawaii",
+        "zip": "85374"
+    },
+    "contact": {
+        "phone": "(541)453-1280",
+        "servicePhone": "800319773"
+    },
+    "birthday": "1990-30-08",
+    "ip": "25.87.67.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred administration executive certain inside memory final hand. Drug offer claim though people check over ball.",
+        "bio": "Choice country job here. Travel senior fish pull left.\nFirm provide because of. Control although believe all piece.\nCheck close network wrong. Need back employee power."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
