@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Chad Cannon DDS",
+    "age": 57,
+    "address": {
+        "street": "Kenneth Hollow",
+        "city": "East Sandra",
+        "state": "New York",
+        "zip": "81663"
+    },
+    "contact": {
+        "phone": "465-789-4454",
+        "servicePhone": "800699667"
+    },
+    "birthday": "1968-13-03",
+    "ip": "200.206.226.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve often six season. Establish artist fast.\nStory commercial rich push speak. Card whether stop indeed.\nFinal forget kitchen my old me star. Citizen toward hot month capital one large politics.",
+        "bio": "Allow security practice Mr reach. Recent development candidate office compare beat involve environment. Standard usually term us drive bring. Carry prepare according thousand arm."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
